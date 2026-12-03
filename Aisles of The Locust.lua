@@ -216,7 +216,7 @@ ESP:AddSwitch("Sniper ESP", function(state)
     end
 end)
 
-ESP:AddSwitch("SovietRifleman ESP", function(state)
+ESP:AddSwitch("Soviet Rifleman ESP", function(state)
     if state then
         SovietRiflemanESP = true
         for _, v in pairs(game.workspace.Snipers:GetChildren()) do
@@ -283,7 +283,7 @@ ESP:AddSwitch("SovietRifleman ESP", function(state)
     end
 end)
 
-ESP:AddSwitch("Item ESP", function(state)
+ESP:AddSwitch("Red Pepper ESP", function(state)
     if state then
         ItemESP = true
         for _, v in pairs(game.workspace.RedPeppers:GetChildren()) do
